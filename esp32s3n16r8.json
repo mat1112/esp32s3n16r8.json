@@ -20,7 +20,7 @@
       ]
     ],
     "mcu": "esp32s3",
-    "variant": "esp32s3n16r8"
+    "variant": "esp32s3usbotg"
   },
   "connectivity": [
     "wifi",
